@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T15:56:30.972Z",
+  "updatedAt": "2026-12-04T17:54:45.437Z",
   "source": "giavang.org",
   "unit": "VND/luong",
   "prices": {
@@ -14,7 +14,7 @@
         "sell": 135300000
       },
       "sourceUpdatedAt": "22:55:03 04/12/2026",
-      "stale": false
+      "stale": true
     },
     "doji": {
       "name": "DOJI",
