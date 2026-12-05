@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:28:28.715Z",
+  "updatedAt": "2026-12-05T01:35:30.806Z",
   "source": "giavang.org",
   "unit": "VND/luong",
   "prices": {
@@ -13,7 +13,7 @@
         "buy": 133800000,
         "sell": 137800000
       },
-      "sourceUpdatedAt": "08:25:03 05/12/2026",
+      "sourceUpdatedAt": "08:35:02 05/12/2026",
       "stale": false
     },
     "doji": {
@@ -39,7 +39,7 @@
         "buy": 129000000,
         "sell": 134000000
       },
-      "sourceUpdatedAt": "08:25:04 05/12/2026",
+      "sourceUpdatedAt": "08:35:02 05/12/2026",
       "stale": false
     },
     "bao-tin-minh-chau": {
@@ -52,33 +52,33 @@
         "buy": 130700000,
         "sell": 135700000
       },
-      "sourceUpdatedAt": "08:25:03 05/12/2026",
+      "sourceUpdatedAt": "08:35:03 05/12/2026",
       "stale": false
     },
     "phu-quy": {
       "name": "Phú Quý",
       "mieng": {
-        "buy": 130000000,
-        "sell": 135500000
+        "buy": 132500000,
+        "sell": 138000000
       },
       "nhan": {
-        "buy": 130000000,
-        "sell": 134000000
+        "buy": 132500000,
+        "sell": 136500000
       },
-      "sourceUpdatedAt": "08:25:04 05/12/2026",
+      "sourceUpdatedAt": "08:35:03 05/12/2026",
       "stale": false
     },
     "mi-hong": {
       "name": "Mi Hồng",
       "mieng": {
-        "buy": 134000000,
-        "sell": 135500000
+        "buy": 135500000,
+        "sell": 137000000
       },
       "nhan": {
-        "buy": 134000000,
-        "sell": 135500000
+        "buy": 135500000,
+        "sell": 137000000
       },
-      "sourceUpdatedAt": "08:25:03 05/12/2026",
+      "sourceUpdatedAt": "08:35:02 05/12/2026",
       "stale": false
     }
   }
