@@ -1,7 +1,7 @@
 name: update-prices
 on:
   schedule:
-    - cron: '*/15 * * * *'   # mỗi 15 phút (có thể trễ vài phút)
+    - cron: '*/45 * * * *'   # mỗi 15 phút (có thể trễ vài phút)
   workflow_dispatch:          # cho phép bấm chạy tay
   repository_dispatch:
     types: [trigger-update-prices] # Thêm dòng này để cho phép gọi từ bên ngoài
