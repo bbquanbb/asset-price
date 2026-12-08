@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:35:35.281Z",
+  "updatedAt": "2026-12-08T02:42:28.481Z",
   "source": "giavang.org",
   "unit": "VND/luong",
   "prices": {
@@ -39,7 +39,7 @@
         "buy": 129000000,
         "sell": 133600000
       },
-      "sourceUpdatedAt": "09:35:08 08/12/2026",
+      "sourceUpdatedAt": "09:40:02 08/12/2026",
       "stale": false
     },
     "bao-tin-minh-chau": {
@@ -52,7 +52,7 @@
         "buy": 133500000,
         "sell": 137500000
       },
-      "sourceUpdatedAt": "09:30:04 08/12/2026",
+      "sourceUpdatedAt": "09:40:02 08/12/2026",
       "stale": false
     },
     "phu-quy": {
@@ -78,7 +78,7 @@
         "buy": 135000000,
         "sell": 136500000
       },
-      "sourceUpdatedAt": "09:30:04 08/12/2026",
+      "sourceUpdatedAt": "09:40:02 08/12/2026",
       "stale": false
     }
   }
