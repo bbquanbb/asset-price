@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:46:19.256Z",
+  "updatedAt": "2026-12-11T21:38:58.695Z",
   "source": "giavang.org",
   "unit": "VND/luong",
   "prices": {
@@ -13,7 +13,7 @@
         "buy": 131100000,
         "sell": 135100000
       },
-      "sourceUpdatedAt": "11:45:03 11/12/2026",
+      "sourceUpdatedAt": "22:55:02 11/12/2026",
       "stale": false
     },
     "doji": {
@@ -26,7 +26,7 @@
         "buy": 131000000,
         "sell": 135000000
       },
-      "sourceUpdatedAt": "11:00:27 11/12/2026",
+      "sourceUpdatedAt": "18:00:12 11/12/2026",
       "stale": false
     },
     "pnj": {
@@ -36,23 +36,23 @@
         "sell": 135300000
       },
       "nhan": {
-        "buy": 126000000,
-        "sell": 131000000
+        "buy": 127000000,
+        "sell": 132000000
       },
-      "sourceUpdatedAt": "11:45:03 11/12/2026",
+      "sourceUpdatedAt": "22:55:02 11/12/2026",
       "stale": false
     },
     "bao-tin-minh-chau": {
       "name": "Bảo Tín Minh Châu",
       "mieng": {
-        "buy": 131100000,
+        "buy": 131000000,
         "sell": 135300000
       },
       "nhan": {
-        "buy": 131100000,
-        "sell": 135100000
+        "buy": 131000000,
+        "sell": 135000000
       },
-      "sourceUpdatedAt": "11:45:03 11/12/2026",
+      "sourceUpdatedAt": "22:55:02 11/12/2026",
       "stale": false
     },
     "phu-quy": {
@@ -65,20 +65,20 @@
         "buy": 131300000,
         "sell": 134800000
       },
-      "sourceUpdatedAt": "11:45:02 11/12/2026",
+      "sourceUpdatedAt": "22:55:02 11/12/2026",
       "stale": false
     },
     "mi-hong": {
       "name": "Mi Hồng",
       "mieng": {
-        "buy": 133500000,
-        "sell": 135000000
+        "buy": 133800000,
+        "sell": 135300000
       },
       "nhan": {
-        "buy": 133500000,
-        "sell": 135000000
+        "buy": 133800000,
+        "sell": 135300000
       },
-      "sourceUpdatedAt": "11:45:02 11/12/2026",
+      "sourceUpdatedAt": "22:55:03 11/12/2026",
       "stale": false
     }
   }
